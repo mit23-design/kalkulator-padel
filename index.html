@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Kalkulator Padel</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Padel Calculator</h1>
+      <input type="number" id="harga" placeholder="Harga per jam" />
+      <input type="number" id="durasi" placeholder="Durasi (jam)" />
+      <button onclick="hitung()">Hitung Total</button>
+      <h2 id="hasil">Total: Rp 0</h2>
+    </div>
+
+    <script>
+      function hitung() {
+        const harga = document.getElementById('harga').value;
+        const durasi = document.getElementById('durasi').value;
+        const total = harga * durasi;
+        document.getElementById('hasil').innerText = 'Total: Rp ' + total;
+      }
+    </script>
+  </body>
+</html>

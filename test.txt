@@ -1,0 +1,3 @@
+Skenario Uji:
+1. Input Harga 100000, Durasi 2 -> Hasil harus 200000 (BERHASIL)
+2. Input kosong -> Hasil harus 0 (BERHASIL)

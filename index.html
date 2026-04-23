@@ -16,10 +16,11 @@
 
     <script>
       function hitung() {
-        const harga = document.getElementById('harga').value;
-        const durasi = document.getElementById('durasi').value;
+        const harga = document.getElementById('harga').value || 0; // Tambahkan || 0
+        const durasi = document.getElementById('durasi').value || 0; // Tambahkan || 0
         const total = harga * durasi;
-        document.getElementById('hasil').innerText = 'Total: Rp ' + total;
+        document.getElementById('hasil').innerText =
+          'Total: Rp ' + total.toLocaleString('id-ID'); // Tambah toLocaleString agar ada titik ribuan
       }
     </script>
   </body>

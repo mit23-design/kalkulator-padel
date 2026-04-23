@@ -1,11 +1,26 @@
+:root {
+  --primary-color: #28a745;
+  --bg-color: #f4f4f4;
+}
+
 body {
   font-family: Arial, sans-serif;
-  background-color: #f4f4f4;
+  background-color: var(--bg-color); /* Gunakan variabel */
   display: flex;
   justify-content: center;
   align-items: center;
   height: 100vh;
 }
+
+button {
+  background-color: var(--primary-color); /* Gunakan variabel */
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
 .container {
   background: white;
   padding: 20px;
@@ -18,14 +33,7 @@ input {
   margin: 10px auto;
   padding: 8px;
 }
-button {
-  background-color: #28a745;
-  color: white;
-  border: none;
-  padding: 10px 20px;
-  cursor: pointer;
-  border-radius: 5px;
-}
+
 button:hover {
   background-color: #218838;
 }
